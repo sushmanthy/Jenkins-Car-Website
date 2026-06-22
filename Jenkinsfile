@@ -13,9 +13,8 @@ pipeline {
         stage('Deploy Website') {
             steps {
                 sh '''
-                sudo mkdir -p /var/www/html
                 sudo rm -rf /var/www/html/*
-                sudo cp -r * /var/www/html/
+                sudo cp -r *.html css js images /var/www/html/
                 '''
             }
         }
